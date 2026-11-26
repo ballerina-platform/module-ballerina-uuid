@@ -1,6 +1,11 @@
 # Change Log
 This file contains all the notable changes done to the Ballerina UUID package through the releases.
 
+## [Unreleased]
+
+### Changed
+- [Update the `crypto` dependency to 2.9.4 to pick up the Bouncy Castle 1.85 fixes](https://github.com/ballerina-platform/ballerina-library/issues/9645)
+
 ## [1.10.2] - 2026-10-16
 
 ### Changed
